@@ -39,6 +39,7 @@ jobs:
           product: postgis
           component: server
           context: "./docker-postgis/15-3.5"
+          dockerfile: "./docker-postgis/15-3.5/Dockerfile"
           target: ""
           dockerhub-username: ${{ vars.DOCKERHUB_USERNAME }}
           dockerhub-token: ${{ secrets.DOCKERHUB_TOKEN }}
