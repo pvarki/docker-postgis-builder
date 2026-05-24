@@ -1,4 +1,4 @@
-# docker-postgis-builder
+# PostGIS builder
 
 Build amd64 and arm64 images of PostGIS from upstream Dockerfile(s)
 
